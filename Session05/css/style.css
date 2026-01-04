@@ -1,0 +1,95 @@
+.div {
+    background: #1eff29;
+    text-align: center;
+    width: 30%;
+    color: black;
+}
+footer {
+    background: #7fbaf5;
+    color: white;
+    text-align: center;
+    width: 40%;
+    font-family:'Courier New', Courier, monospace;
+}
+.center {
+    width: 40%;
+    text-align: center;
+}
+.divbai3 {
+    background-color: #f4f4f9;
+    width: 40%;
+    text-align: center;
+}
+.text-align-left {
+    text-align: left;
+}
+.font-family3 {
+    text-align: left;
+    font-family: 'Courier New', Courier, monospace;
+}
+.divbai4 {
+    background-color: #f4f4f9;
+    width: 50%;
+    text-align: center;
+}
+.divbai5 {
+    background-color: #f4f4f9;
+    width: 50%;
+    text-align: center;
+}
+button {
+    background-color: #00bfff;
+}
+.inputbai5 {
+    border: 2px solid #1e90ff;
+    padding: 5px;
+}
+
+/*Bài Tập Tỏng Hợp */
+.divbtth {
+    background-color: #0284c7;
+    color: white;
+    text-align: center;
+}
+.color-btth {
+    color: #00bfff;
+}
+.thecuoi {
+    text-align: center;
+    color: #fff;
+    font-size: 32px;
+    font-weight: 900;
+    background-color: #0284c7;
+}
+/* .list-service {
+
+} */
+.service-item {
+    list-style: none;
+}
+/*Bai 6*/
+.divbai6 {
+    background-color: #f4f4f9;
+    width: 50%;
+    text-align: center;
+}
+.divbai6-1 {
+    text-align: center;
+    width: 50%;
+}
+.h3bai6 {
+    color: #1e90ff;
+    width: 50%;
+    text-align: center;
+}
+/*Bai 7*/
+.divbai7 {
+    background-color: #f4f4f9;
+    width: 50%;
+    text-align: center;
+}
+.div2bai7 {
+    /* color: #1e90ff; */
+    width: 50%;
+    text-align: center;   
+}
